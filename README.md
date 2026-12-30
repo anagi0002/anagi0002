@@ -137,7 +137,8 @@ Shipped with FastAPI backend, Flutter (Android/iOS), Windows EXE, and CI/CD.
   &nbsp;
   <a href="https://www.linkedin.com/in/ahmed-nagi-7a1a1638b"><img src="https://raw.githubusercontent.com/anagi0002/anagi0002/main/assets/link-linkedin.png?v=4" height="48" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:tonysaleeb23@gmail.com"><img src="https://raw.githubusercontent.com/anagi0002/anagi0002/main/assets/link-email.png?v=4" height="48" alt="Email" /></a>
+  <a href="mailto:ahmed
+nagy0002@icloud.com"><img src="https://raw.githubusercontent.com/anagi0002/anagi0002/main/assets/link-email.png?v=4" height="48" alt="Email" /></a>
 </p>
 
 ---
